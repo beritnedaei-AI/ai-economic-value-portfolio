@@ -1,5 +1,5 @@
 # AI Economic Value Observatory
-Independent research portfolio — Dr. Bahareh Hosseinnezhad Nedaei
+Independent research portfolio — Dr. Bahareh Nedaei
 
 An independent research project focusing on labour economics, human capital, occupational wage distributions and the conditional economic value of AI-assisted work. No firm-size focus.
 
